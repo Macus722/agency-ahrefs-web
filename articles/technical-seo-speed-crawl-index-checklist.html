@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <link rel="stylesheet" href="../assets/tailwind.min.css">
+  <link rel="icon" href="../assets/logo_transparent.png"/>
+  <meta charset="UTF-8"/>
+  <title>技术SEO入门：网站速度与索引问题自查 | Agency Ahrefs</title>
+  <meta name="description" content="马来西亚中小企业常见的网站速度慢、页面无法被抓取或索引问题，提供简单自查步骤，帮你快速找出技术障碍。"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="canonical" href="https://agency-ahrefs.com/articles/technical-seo-speed-crawl-index-checklist"/>
+  <meta property="og:title" content="技术SEO入门：网站速度与索引问题自查 | Agency Ahrefs"/>
+  <meta property="og:description" content="马来西亚中小企业常见的网站速度慢、页面无法被抓取或索引问题，提供简单自查步骤，帮你快速找出技术障碍。"/>
+  <meta property="og:type" content="article"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  </head>
+<body class="bg-white text-brand-navy">
+<header class="fixed inset-x-0 top-0 z-40 border-b border-gray-100 bg-white/95 backdrop-blur-md shadow-sm">
+    
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6 md:py-4">
+    <a href="../index" class="flex items-center gap-2"><img src="../assets/logo_transparent.png" alt="Agency Ahrefs SEO Authority Logo" class="h-8 w-auto object-contain" loading="eager"></a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-brand-navy">
+      <a href="../index" class="hover:text-brand-orange">首页</a>
+      <a href="../solutions/seo-services" class="hover:text-brand-orange">什么是 SEO</a>
+      <a href="../solutions/geo-services" class="hover:text-brand-orange">什么是 GEO</a>
+      <a href="../solutions/aeo-services" class="hover:text-brand-orange">什么是 AEO</a>
+      <a href="../agencies" class="hover:text-brand-orange">SEO 数据平台</a>
+      <a href="../case-studies" class="hover:text-brand-orange">权威成果</a>
+    </nav>
+  </div>
+</header>
+<main class="mx-auto max-w-3xl px-4 pt-28 pb-24">
+  <div class="mb-8">
+    <span class="ml-3 text-xs text-brand-gray">阅读时间：2 分钟</span>
+  </div>
+  <h1 class="text-3xl md:text-4xl font-extrabold text-brand-navy leading-tight tracking-tight">技术 SEO 入门：网站速度、抓取与索引问题怎么排查</h1>
+  <p class="mt-4 text-brand-gray text-sm">由 Agency Ahrefs 知识团队整理 · 更新于 2026 年</p>
+  <hr class="my-8 border-gray-200"/>
+  <div class="mb-10 rounded-2xl overflow-hidden border border-slate-200/60 shadow-sm">
+    <img class="w-full h-[380px] object-cover" src="/assets/uploads/10994f8c-2380-4a02-ad11-46cb91919455.webp" alt="技术 SEO 入门：网站速度、抓取与索引问题怎么排查" decoding="async">
+  </div>
+  <div class="prose">
+<p>很多中小企业花了不少心思做内容，却发现网站排名迟迟不上来。问题往往不在内容本身，而在技术层面：网站速度太慢，或是搜索引擎根本没有抓取到你的页面。本文整理了常见状况，并提供一套可以自行操作的排查步骤。</p>
+<h2>常见的技术问题</h2>
+<p>在马来西亚，许多中小企业的网站使用共享主机或较旧的主题，加上大量未压缩的图片，导致手机上的加载时间偏长。另一个常见情况是网站改版后，旧页面没有正确转向新地址，或者页面被误设为不允许索引，结果搜索引擎找不到它们。</p>
+<p><img src="/assets/uploads/2b096ffc-1c75-4617-8a94-f23fb338662f.webp" alt="常见的技术问题" loading="lazy" decoding="async" style="max-width:100%;height:auto"></p>
+<h2>网站速度自查步骤</h2>
+<p>第一步，用 Google PageSpeed Insights 测试首页和两三个主要产品页，分别查看手机与桌面的结果。第二步，检查图片大小，单张超过 500 KB 的图片通常值得压缩或转换为 WebP 格式。第三步，留意是否加载了不必要的插件或第三方脚本，逐一停用后再测试，观察变化。</p>
+<h2>抓取与索引自查步骤</h2>
+<p>第一步，打开 Google Search Console，进入“网页索引”报告，查看哪些页面显示为未编入索引，并记下原因。第二步，检查网站根目录的 robots.txt 文件，确认重要页面没有被禁止抓取。第三步，在页面源代码中搜索 noindex 标签，确认只有不需要出现在搜索结果中的页面带有这个标签。第四步，检查 XML 网站地图是否包含所有重要页面，并已提交到 Search Console。</p>
+<h2>排查顺序与注意事项</h2>
+<p>建议先处理抓取与索引问题，因为页面无法被收录时，速度优化的效果就很有限。每次只修改一项设置，并记录修改日期，方便之后对照成效。若网站有大量页面或使用特定系统，技术细节可能较复杂，可以请熟悉技术 SEO 的人员协助检查。</p>
+<p>如果你的网站已经完成以上自查，仍有疑问，欢迎透过 hello@agencyahrefs.com 与我们联系，我们会按照实际情况提供建议。</p>
+</div>
+  <div class="mt-16 rounded-2xl bg-orange-50 border border-brand-orange/20 px-6 py-10 text-center">
+    <h2 class="text-xl font-bold text-brand-navy">探索更多 SEO 知识</h2>
+    <p class="mt-2 text-sm text-brand-gray">深入了解 SEO、GEO 与 AEO 的完整知识体系</p>
+    <a href="../seo-vs-geo-vs-aeo" class="mt-6 inline-block rounded-full bg-brand-orange px-8 py-3 text-sm font-semibold text-white hover:bg-[#e67300]">查看 SEO vs GEO vs AEO 对比</a>
+  </div>
+</main>
+<footer class="bg-white border-t border-gray-200 text-brand-navy pt-16 pb-8 mt-24">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+      <div class="col-span-2">
+        <a href="../index" class="flex items-center gap-2 mb-4"><img src="../assets/logo_transparent.png" alt="Agency Ahrefs SEO Authority Logo" class="h-8 w-auto object-contain" loading="eager"></a>
+        <p class="text-sm text-brand-navy/60 max-w-xs">中文互联网领先的 SEO、GEO 与 AEO 知识库。权威解析搜索引擎优化、AI 概览与答案引擎的原理与策略。</p>
+      </div>
+      <div><h3 class="font-bold text-brand-navy mb-4 text-sm">知识体系</h3><ul class="space-y-2 text-sm text-brand-navy/60">
+        <li><a href="../solutions/seo-services" class="hover:text-brand-orange">什么是 SEO</a></li>
+        <li><a href="../solutions/geo-services" class="hover:text-brand-orange">什么是 GEO</a></li>
+        <li><a href="../solutions/aeo-services" class="hover:text-brand-orange">什么是 AEO</a></li>
+        <li><a href="../local-seo-malaysia" class="hover:text-brand-orange">本地 SEO</a></li>
+      </ul></div>
+      <div><h3 class="font-bold text-brand-navy mb-4 text-sm">SEO 文章</h3><ul class="space-y-2 text-sm text-brand-navy/60">
+        <li><a href="seo-keyword-research" class="hover:text-brand-orange">关键词研究指南</a></li>
+        <li><a href="technical-seo-guide" class="hover:text-brand-orange">技术SEO完整指南</a></li>
+        <li><a href="link-building-guide" class="hover:text-brand-orange">外链建设策略</a></li>
+        <li><a href="on-page-seo-guide" class="hover:text-brand-orange">On-Page SEO指南</a></li>
+      </ul></div>
+    </div>
+    <div class="pt-8 border-t border-gray-200 flex justify-between items-center text-xs text-brand-navy/40">
+      <p>&copy; <span id="year"></span> Agency Ahrefs. 保留所有权利。</p>
+      <a href="mailto:hello@agencyahrefs.com" class="hover:text-brand-navy">hello@agencyahrefs.com</a>
+    </div>
+  </div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body></html>
